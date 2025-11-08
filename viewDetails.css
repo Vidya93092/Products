@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#cart{
+    width: 900px;
+    height: 100%;
+    background: linear-gradient(135deg, #f7f6ef, #dfdbc4);
+    margin-top: 10px;
+    margin-left: 400px;
+}
+#brand{
+    font-size: 20px;
+    margin-top: 20px;
+}
+#category{
+    font-size: 20px;
+    margin-top: 20px;
+}
+#description{
+    font-size: 20px;
+    margin-top: 20px;
+    text-transform: capitalize;
+}
+#price{
+    font-size: 20px;
+    margin-top: 25px;
+}
+#cost{
+    color: red;
+    font-size: 25px;
+    margin-left: 10px;
+}
+#add{
+    height: 45px;
+    width: 170px;
+    border-radius: 5px;
+    background-color: rgb(9, 9, 182);
+    color: white;
+    border: none;
+    font-size: 18px;
+    margin-top: 20px;
+}
+#back{
+    height: 45px;
+    width: 200px;
+    border-radius: 5px;
+    background-color: red;
+    color: white;
+    border: none;
+    font-size: 18px;
+}
+#detail{
+   margin-left: 400px;
+   padding-right: 10px;
+   margin-top: -250px;
+}
+#h1{
+    margin-left: 20px;
+    font-size: 40px;
+}
+             
+#rating{
+    margin-left: 20px;
+}
+#comment{
+    margin-top: 20px;
+    font-size: 20px;
+    padding-left: 20px;
+}
+#nam{
+    margin-top: 20px;
+    font-size: 20px;
+    padding-left: 20px;
+}

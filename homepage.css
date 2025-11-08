@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav{
+    height: 80px;
+    width: 100%;
+    background:linear-gradient(135deg, #cb7eb3, #cc0aac);
+    font-size: 25px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    position: fixed;
+}
+#containerBox{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 25px;
+    padding: 10px;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+#logo{
+    width: 60px;
+    height: 60px;
+    margin-right: 50px;
+    margin-top: 5px;
+}
+input{
+    height: 40px;
+    width: 300px;
+    border-radius: 15px;
+    border: none;
+    font-size: 20px;
+}
+input [type="text"]{
+    margin-left: 20px;
+}
+#input::placeholder{
+    font-size: 20px;
+    text-align: center;
+}
+#cart{
+    height: 500px;
+    width: 100%;
+    background-color: whitesmoke;
+    margin-top: 10px;
+    box-shadow: 5px 10px 10px 0 gray;
+    border-radius: 10px 10px;
+}
+img{
+    height: 280px;
+    width: 100%;
+    background: linear-gradient(135deg, #cc92b9, #c056ae);
+    border-radius: 10px;
+
+}
+img:hover{
+    transform: scale(1.01);
+}
+/* #cart:hover{
+    transform: scale(1.01);
+    transition-duration: 2s;
+} */
+.title{
+    font-size: 25px;
+    text-align: center;
+    margin-top: 10px;
+}
+#rating{
+    margin-top: 20px;
+    text-align: center;
+    font-size: 20px;
+}
+#price{
+    font-size: 20px;
+    margin-left: 40px;
+    margin-top: 35px;
+    font-size: 20px;
+}
+#cost{
+    color: green;
+    margin-left: 10px;
+    font-size: 25px;
+}
+#view{
+    height: 50px;
+    width: 150px;
+    border-radius: 5px;
+    background-color: blue;
+    color: white;
+    border: none;
+    font-size: 20px;
+    margin-left: 200px;
+    margin-top: -35px;
+}

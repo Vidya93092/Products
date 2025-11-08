@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img{
+    height: 320px;
+    width: 350px;
+    margin-right: 50px;
+}
+main{
+    height: 400px;
+    width: 1000px;
+    background-color: rgba(245, 245, 245, 0.842);
+    margin-top: 20px;
+    border-radius: 10px;
+    box-shadow: 5px 10px 5px  rgb(239, 238, 238);
+    margin-left: 300px;
+}
+#cart{
+    margin-left: 350px;
+    margin-top: -280px;
+}
+h1{
+    font-size: 35px;
+}
+#availability,#category,#return,#shipping,#stock,#warranty,#price{
+    margin-top: 10px;
+    font-size: 20px;
+}
+#remove{
+    height: 50px;
+    width: 150px;
+    font-size: 20px;
+    border: none;
+    color: white;
+    background-color: red;
+    margin-left: 800px;
+}
+#btn{
+    margin-top: -150px;
+}
